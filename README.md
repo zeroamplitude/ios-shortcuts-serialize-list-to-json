@@ -4,7 +4,7 @@ An iOS shortcut that turns a list into a single text value containing a JSON arr
 
 ## Install
 
-[Download the signed shortcut](https://raw.githubusercontent.com/zeroamplitude/serialize-list-to-json/main/Serialize%20List%20to%20JSON.shortcut). On your iPhone, open the download in **Files** and tap **Add Shortcut**.
+[Download the signed shortcut](https://raw.githubusercontent.com/zeroamplitude/ios-shortcuts-serialize-list-to-json/main/Serialize%20List%20to%20JSON.shortcut). On your iPhone, open the download in **Files** and tap **Add Shortcut**.
 
 ## Send a list in a request
 
